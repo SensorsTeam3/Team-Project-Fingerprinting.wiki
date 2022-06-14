@@ -3,6 +3,21 @@
 2. [Weekly report](#weekly-report)
 
 ## Introducing the application
+![센서](https://user-images.githubusercontent.com/75434746/173495160-abfbe1f6-43c0-4e87-a96a-f14495341574.jpeg)
+![센서 2](https://user-images.githubusercontent.com/75434746/173495172-9f0eb60b-0248-4094-8723-5bf64a4b34d7.jpeg)
+![센서 3](https://user-images.githubusercontent.com/75434746/173495176-a74f556c-71c2-4740-8c84-184f9c54d5b8.jpeg)
+![센서 4](https://user-images.githubusercontent.com/75434746/173495180-0ce5d886-db46-4a2d-96df-79d9df23b45a.jpeg)
+![센서 5](https://user-images.githubusercontent.com/75434746/173495189-caec7d49-fbb9-4590-a7f9-bf92f9240523.jpeg)
+![센서 6](https://user-images.githubusercontent.com/75434746/173495192-95e8e6eb-4efc-4301-bdf9-45b35e19e6d1.jpeg)
+![센서 7](https://user-images.githubusercontent.com/75434746/173495193-dac40dde-7ff7-4b31-ba76-cbd82296a1ce.jpeg)
+![센서 8](https://user-images.githubusercontent.com/75434746/173495195-52cfa8f9-c53f-4755-a116-b152c3205a32.jpeg)
+![센서 9](https://user-images.githubusercontent.com/75434746/173495197-5e98374d-3026-4f3c-a9f3-9231788d34f0.jpeg)
+![센서 10](https://user-images.githubusercontent.com/75434746/173495198-29ac805f-0c17-4744-bd12-f519dd1f4eff.jpeg)
+![센서 11](https://user-images.githubusercontent.com/75434746/173495202-459ee83e-b1c7-4b52-9e34-5762bce2f525.jpeg)
+![센서 12](https://user-images.githubusercontent.com/75434746/173495223-a5a39f17-6835-427e-8c9f-4e4b9fc4d7bb.jpeg)
+![센서 13](https://user-images.githubusercontent.com/75434746/173495234-18f62e64-7198-4f2d-b7b2-2632e1b2c180.jpeg)
+![센서 14](https://user-images.githubusercontent.com/75434746/173495238-28c567aa-32b0-40f2-aa31-b9bb37dc6eea.jpeg)
+![센서 15](https://user-images.githubusercontent.com/75434746/173495240-8a0e2953-6555-432a-8cee-d3500ccf846e.jpeg)
 
 
 ## weekly report
@@ -49,6 +64,11 @@
 4. Temporary data collection
    - In order to collect and utilize data from real apps, we decided to collect data with a demo app based on open source
 
+### 13 week
+1. Conducting a test with temporary data
+2. Compare algorithms based on test results
+    - Ensure WKNN algorithms are most accurate
+    - When checking the location, there are several points with relatively high similarity, and in this case, the location estimation error is small only when the K value is increased relatively and the average is calculated, so the test is carried out while raising the K value
 
 
 # 센서와 무선 네트워크 팀 프로젝트 3조
@@ -97,3 +117,10 @@
     - 오픈 소스와 임시 데이터를 활용하여 앱 개발 시작
 4. 임시 데이터 수집
     - 실제 앱에서 데이터를 수집하고 활용하기 위해 오픈 소스를 토대로 한 데모 앱으로 데이터를 수집해보기로 함
+
+### 13 week
+1. 임시 데이터를 통한 테스트 진행
+2. 테스트 진행 결과를 토대로 알고리즘 비교
+    - WKNN 알고리즘이 가장 정확도가 높은 것을 확인
+    - 위치를 확인할 때는 유사도가 상대적으로 큰 지점들이 여러 개인 경우로, 이 경우 K 값을 상대적으로 크게 하여 평균을 구해야 위치 추정 오차가 작게 되므로, K 값을 올리며 테스트를 진행함
+
