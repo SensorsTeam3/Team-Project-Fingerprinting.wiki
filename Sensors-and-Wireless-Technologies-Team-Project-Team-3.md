@@ -5,10 +5,13 @@
 ## Introducing the application
 ![수정1](https://user-images.githubusercontent.com/75434746/173776144-d3271eec-600a-476a-9dc7-26ebb27e5a8b.jpeg)
 ![수정1 2](https://user-images.githubusercontent.com/75434746/173776175-00eeb001-3dc0-4ce9-bc72-75c587d9ee89.jpeg)
-![수정1 3](https://user-images.githubusercontent.com/75434746/173776184-0f3a6b02-1eba-4725-ab22-3c546d88e0fc.jpeg)
+![수정1 3](https://user-images.githubusercontent.com/75434746/173776184-0f3a6b02-1eba-4725-ab22-3c546
+![수정2 4](https://user-images.githubusercontent.com/75434746/173849631-63d1d7c2-0382-4593-a4f0-db893102e1cc.jpg)
+d88e0fc.jpeg)
 ![수정1 4](https://user-images.githubusercontent.com/75434746/173776194-9544b8be-494a-41cf-9259-de02eab56b66.jpeg)
 ![수정1 5](https://user-images.githubusercontent.com/75434746/173776196-d95b68a9-35a0-471b-bf80-f36c66f0dd17.jpeg)
 ![수정1 6](https://user-images.githubusercontent.com/75434746/173776197-4112d5ce-768b-4e7e-bae2-988d9158f2b4.jpeg)
+![수정2 7](https://user-images.githubusercontent.com/75434746/173849663-1b1e51a0-a344-4e8e-89c6-aeb32473adfe.jpg)
 ![수정1 7](https://user-images.githubusercontent.com/75434746/173776204-b685b1b7-7eff-4c15-b66c-c926aa93a82b.jpeg)
 ![수정1 8](https://user-images.githubusercontent.com/75434746/173776207-8d16be67-5f4b-4de5-b1fc-361a5244f456.jpeg)
 ![수정1 9](https://user-images.githubusercontent.com/75434746/173776210-ac9114a6-b9ad-45e2-b3ef-e5024b36e978.jpeg)
