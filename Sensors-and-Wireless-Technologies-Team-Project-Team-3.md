@@ -16,7 +16,7 @@
 ![수정1 11](https://user-images.githubusercontent.com/75434746/173776258-6a0db167-1c9d-4a28-8ea4-6cf075a7f14d.jpeg)
 ![수정1 12](https://user-images.githubusercontent.com/75434746/173776268-7c66fe98-010a-4220-8ca7-d893c314f86c.jpeg)
 ![수정1 13](https://user-images.githubusercontent.com/75434746/173776276-27cefab3-5e05-44aa-bdd8-0d0e52105c47.jpeg)
-![수정1 14](https://user-images.githubusercontent.com/75434746/173776279-d0306c0c-e2a9-4916-a686-efa4a7755a56.jpeg)
+![수정1](https://user-images.githubusercontent.com/75434746/173780979-e5c1eac8-786e-48f7-9cd2-31dc5e46aaec.jpg)
 ![수정1 15](https://user-images.githubusercontent.com/75434746/173776282-ecccda72-1531-4d68-b879-0b3c005e17b9.jpeg)
 ![수정1 16](https://user-images.githubusercontent.com/75434746/173776286-5bd81d18-a155-46ed-8573-6e85165547aa.jpeg)
 
@@ -40,7 +40,7 @@
    - PL: 안해빈 is responsible for collecting, processing and developing resources for app development
    - Developer: 김동민 is responsible for detailed code analysis, code writing, and overall development
    - DA: 박재석 is responsible for app analysis, data collection and processing
-   - PM: 조현서 is responsible for overall code analysis, leading and organizing meetings
+   - PM: 조현서 is responsible for overall code analysis, documentation
 
 2. Discuss how to implement the app
    - Discuss how users will collect data and show features to users
@@ -96,7 +96,7 @@
     - PL: 안해빈은 앱 개발에 필요한 리소스 수집 및 가공과 개발 담당
     - Developer: 김동민은 코드의 자세한 분석과 코드 작성 및 전반적인 개발 담당
     - DA: 박재석은 앱 분석과 데이터 수집 및 가공 담당
-    - PM: 조현서는 전반적인 코드 분석과 회의 주도 및 회의록 정리 담당
+    - PM: 조현서는 전반적인 코드 분석과 문서화 담당
 
 2. 앱 구현 방법 논의
     - 앱 사용자가 어떻게 데이터를 수집하고 앱 사용자에게 어떻게 기능을 보여줄 것인지 논의
