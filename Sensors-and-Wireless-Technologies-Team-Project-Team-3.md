@@ -5,7 +5,7 @@
 ## Introducing the application
 ![수정1](https://user-images.githubusercontent.com/75434746/173776144-d3271eec-600a-476a-9dc7-26ebb27e5a8b.jpeg)
 ![수정1 2](https://user-images.githubusercontent.com/75434746/173776175-00eeb001-3dc0-4ce9-bc72-75c587d9ee89.jpeg)
-![수정1 3](https://user-images.githubusercontent.com/75434746/173776184-0f3a6b02-1eba-4725-ab22-3c546
+![수정2 3](https://user-images.githubusercontent.com/75434746/173849930-fcb2e312-a895-40bc-9730-1c9c6f55eced.jpg)
 ![수정2 4](https://user-images.githubusercontent.com/75434746/173849631-63d1d7c2-0382-4593-a4f0-db893102e1cc.jpg)
 d88e0fc.jpeg)
 ![수정1 4](https://user-images.githubusercontent.com/75434746/173776194-9544b8be-494a-41cf-9259-de02eab56b66.jpeg)
