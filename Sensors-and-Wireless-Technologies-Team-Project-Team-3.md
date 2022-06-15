@@ -3,21 +3,22 @@
 2. [Weekly report](#weekly-report)
 
 ## Introducing the application
-![센서](https://user-images.githubusercontent.com/75434746/173495160-abfbe1f6-43c0-4e87-a96a-f14495341574.jpeg)
-![센서 2](https://user-images.githubusercontent.com/75434746/173495172-9f0eb60b-0248-4094-8723-5bf64a4b34d7.jpeg)
-![센서 3](https://user-images.githubusercontent.com/75434746/173495176-a74f556c-71c2-4740-8c84-184f9c54d5b8.jpeg)
-![센서 4](https://user-images.githubusercontent.com/75434746/173495180-0ce5d886-db46-4a2d-96df-79d9df23b45a.jpeg)
-![센서 5](https://user-images.githubusercontent.com/75434746/173495189-caec7d49-fbb9-4590-a7f9-bf92f9240523.jpeg)
-![센서 6](https://user-images.githubusercontent.com/75434746/173495192-95e8e6eb-4efc-4301-bdf9-45b35e19e6d1.jpeg)
-![센서 7](https://user-images.githubusercontent.com/75434746/173495193-dac40dde-7ff7-4b31-ba76-cbd82296a1ce.jpeg)
-![센서 8](https://user-images.githubusercontent.com/75434746/173495195-52cfa8f9-c53f-4755-a116-b152c3205a32.jpeg)
-![센서 9](https://user-images.githubusercontent.com/75434746/173495197-5e98374d-3026-4f3c-a9f3-9231788d34f0.jpeg)
-![센서 10](https://user-images.githubusercontent.com/75434746/173495198-29ac805f-0c17-4744-bd12-f519dd1f4eff.jpeg)
-![센서 11](https://user-images.githubusercontent.com/75434746/173495202-459ee83e-b1c7-4b52-9e34-5762bce2f525.jpeg)
-![센서 12](https://user-images.githubusercontent.com/75434746/173495223-a5a39f17-6835-427e-8c9f-4e4b9fc4d7bb.jpeg)
-![센서 13](https://user-images.githubusercontent.com/75434746/173495234-18f62e64-7198-4f2d-b7b2-2632e1b2c180.jpeg)
-![센서 14](https://user-images.githubusercontent.com/75434746/173495238-28c567aa-32b0-40f2-aa31-b9bb37dc6eea.jpeg)
-![센서 15](https://user-images.githubusercontent.com/75434746/173495240-8a0e2953-6555-432a-8cee-d3500ccf846e.jpeg)
+![수정1](https://user-images.githubusercontent.com/75434746/173776144-d3271eec-600a-476a-9dc7-26ebb27e5a8b.jpeg)
+![수정1 2](https://user-images.githubusercontent.com/75434746/173776175-00eeb001-3dc0-4ce9-bc72-75c587d9ee89.jpeg)
+![수정1 3](https://user-images.githubusercontent.com/75434746/173776184-0f3a6b02-1eba-4725-ab22-3c546d88e0fc.jpeg)
+![수정1 4](https://user-images.githubusercontent.com/75434746/173776194-9544b8be-494a-41cf-9259-de02eab56b66.jpeg)
+![수정1 5](https://user-images.githubusercontent.com/75434746/173776196-d95b68a9-35a0-471b-bf80-f36c66f0dd17.jpeg)
+![수정1 6](https://user-images.githubusercontent.com/75434746/173776197-4112d5ce-768b-4e7e-bae2-988d9158f2b4.jpeg)
+![수정1 7](https://user-images.githubusercontent.com/75434746/173776204-b685b1b7-7eff-4c15-b66c-c926aa93a82b.jpeg)
+![수정1 8](https://user-images.githubusercontent.com/75434746/173776207-8d16be67-5f4b-4de5-b1fc-361a5244f456.jpeg)
+![수정1 9](https://user-images.githubusercontent.com/75434746/173776210-ac9114a6-b9ad-45e2-b3ef-e5024b36e978.jpeg)
+![수정1 10](https://user-images.githubusercontent.com/75434746/173776239-137d5322-bdaa-49d0-b7b4-6dc6ab274dcc.jpeg)
+![수정1 11](https://user-images.githubusercontent.com/75434746/173776258-6a0db167-1c9d-4a28-8ea4-6cf075a7f14d.jpeg)
+![수정1 12](https://user-images.githubusercontent.com/75434746/173776268-7c66fe98-010a-4220-8ca7-d893c314f86c.jpeg)
+![수정1 13](https://user-images.githubusercontent.com/75434746/173776276-27cefab3-5e05-44aa-bdd8-0d0e52105c47.jpeg)
+![수정1 14](https://user-images.githubusercontent.com/75434746/173776279-d0306c0c-e2a9-4916-a686-efa4a7755a56.jpeg)
+![수정1 15](https://user-images.githubusercontent.com/75434746/173776282-ecccda72-1531-4d68-b879-0b3c005e17b9.jpeg)
+![수정1 16](https://user-images.githubusercontent.com/75434746/173776286-5bd81d18-a155-46ed-8573-6e85165547aa.jpeg)
 
 
 ## weekly report
@@ -48,10 +49,12 @@
      - Since the database can be utilized for future app expansion, the current development phase decides to store it on the device
 
 ### 11 week
-1. Selection of open source
+1. Select Sensor
+    - Using a barometer
+2. Selection of open source
     - Analyze the open sources that you have studied and decide to use the open sources that you think are best suited to
     - https://github.com/SensorsTeam3/wifi-indoor-sensing
-2. App UI/UX Conference
+3. App UI/UX Conference
    - The UI/UX that users experience before using the function is important, so we decide on the UI/UX based on the reference we have researched
 
 ### 12 week
@@ -102,10 +105,12 @@
       - 추후 앱 확장 시 데이터베이스를 활용할 수 있기 때문에 현재 개발 단계에서는 기기에 저장하는 것으로 결정
 
 ### 11 week
-1. 오픈 소스 선정
+1. 센서 선정
+    - 기압계 사용
+2. 오픈 소스 선정
     - 각자 조사해온 오픈 소스들을 분석해보고 가장 적합하다고 생각되는 오픈 소스를 선정하여 활용하기로 결정
     - (오픈소스 깃헙 주소)
-2. 앱 UI/UX 회의
+3. 앱 UI/UX 회의
     - 사용자가 기능을 이용하기 전에 먼저 경험하는 UI/UX가 중요하다고 생각하기 때문에 각자 조사해온 레퍼런스를 토대로 UI/UX를 결정함
 
 ### 12 week
