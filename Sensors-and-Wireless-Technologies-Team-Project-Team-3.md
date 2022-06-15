@@ -28,7 +28,7 @@
    - The given approach is Fingerprinting and Geometric approach
    - Select Fingerprinting through a meeting
    - Fingerprinting is an approach that stores signal strength combinations received from APs for each location and determines their location based on the values stored at a specific location
-   - Geometric approaches generate a mathematical model of signal propagation properties, where devices use this model to triangulate/multiple/triangulate positions using measurements
+   - Geometric approaches generate a mathematical model of signal propagation properties, where devices use this model to trilaterate/multilaterate/triangulate positions using measurements
    - Fingerprinting is an easy way to collect data when working on a team project because it is easy to implement and users can contribute to data and build data
 2. App planning - Map
     - The most intuitive application for the user to use the location identification function is the map
@@ -83,7 +83,7 @@
    - 주어진 접근법은 Fingerprinting과 Geometrical approach 두 가지
    - 회의를 통해 Fingerprinting 선택
    - Fingerprinting은 위치마다 AP에서 받는 신호세기 조합들을 저장해놓고 특정 위치에서 저장해놨던 값을 토대로 위치를 파악하는 접근법
-   - Geometrical approach는 신호 전파 속성의 수학적 모델을 생성하고, 장치가 이 모델을 사용하여 측정값을 사용하여 위치를 삼각측량/다중측량/삼각측량하는 접근법
+   - Geometrical approach는 신호 전파 속성의 수학적 모델을 생성하고, 장치가 이 모델을 사용하여 측정값을 사용하여 위치를 삼변측량/다중측량/삼각측량하는 접근법
    - 구현이 쉽고, 이용자들이 데이터에 공헌할 수 있어 데이터를 구축해나갈 수 있다는 점에서 팀 프로젝트를 수행할 때 데이터를 수집하기에 용이하다는 의견으로 Fingerprinting 접근법을 택함
 
 2. 앱 구상 - 지도
